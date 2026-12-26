@@ -94,3 +94,39 @@ This repository contains the project notebooks, machine learning analysis, dashb
 Conclusion
 
 The project demonstrates how data analytics and machine learning can help identify employee attrition patterns and support evidence-based HR decisions.
+
+How to Run the Dashboard
+
+The project includes an interactive dashboard developed using Streamlit.
+
+Prerequisites
+
+Python 3.9 or later
+
+Required libraries listed in requirements.txt
+
+Installation
+
+Clone the repository:
+
+git clone https://github.com/Omnia-ITAdmin/employee-attrition-analysis.git
+
+Navigate to the project folder:
+
+cd employee-attrition-analysis
+
+Install the required libraries:
+
+pip install -r requirements.txt
+
+Run the Dashboard
+
+Run the Streamlit application:
+
+streamlit run dashboard_phase4.py
+
+The dashboard will open in your default browser, usually at:
+
+http://localhost:8501
+
+Note: Make sure the required dataset and project files are available in the correct locations before running the dashboard.
